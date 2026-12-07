@@ -19,6 +19,9 @@ A self-hosted home server running media, storage and the APIs behind my apps, wi
 
 ### Projects
 
+**[Deckbound](https://github.com/EthanMW2000/deckbound-public)**
+Non-commercial Riftbound fan project for tracking a shared card collection and building decks.
+
 **[Portfolio](https://github.com/EthanMW2000/portfolio)**
 Personal site built with Next.js, React, and MUI. Includes a photography gallery backed by S3 and CloudFront, with a private admin upload page protected by GitHub OAuth.
 
